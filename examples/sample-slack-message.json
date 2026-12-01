@@ -1,0 +1,127 @@
+{
+  "text": "MRR grew 9.5% to $24,048 (+$2,085 net new), ARR $288,574.",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": ":bar_chart: SaaS metrics — November 2026",
+        "emoji": true
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "demo data (invoices)  ·  USD  ·  :test_tube: Stripe test mode"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*MRR grew 9.5% to $24,048 (+$2,085 net new), ARR $288,574.*"
+      }
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*MRR*\n$24,048 · :arrow_up_small: +9.5%"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*ARR*\n$288,574"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Net new MRR*\n+$2,085 _(prev +$4,098)_"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Paying customers*\n128 (+13)"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*ARPU*\n$187.87 · :arrow_down_small: -1.6%"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Customer churn*\n4.3% · :red_circle: +2.5 pts"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Gross MRR churn*\n3.0% · :red_circle: +2.2 pts"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*NRR*\n99.0%"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Quick ratio*\n4.16"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*LTV (est.)*\n$5,419"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*MRR movements*\n:large_green_circle: New: *+$2,280* (17)\n:arrow_up: Expansion: *+$435.00* (5)\n:recycle: Reactivation: *+$29.00* (1)\n:arrow_down: Contraction: *-$180.00* (2)\n:red_circle: Churn: *-$479.20* (5)\n= Net new *+$2,085*  ($21,963 → $24,048)"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*MRR trend, 12 months*\n`▁▁▂▂▃▄▄▅▅▆▇█`  $2,566 (2025-12) → $24,048 (2026-11)"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:trophy: Top wins*\n• Lumenspark Commerce — New *+$299.00* _Pro_\n• Quartzpath Systems — New *+$299.00* _Pro_\n• Quartzfield Logistics — New *+$299.00* _Pro_\n• Harborwind Studio — New *+$299.00* _Pro_\n• Echoleaf Works — New *+$249.17* _Pro_"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:warning: Top losses*\n• Peakwind Studio — Churn *-$299.00* _Pro_\n• Cloudleaf Agency — Churn *-$99.00* _Growth_\n• Ironcraft Finance — Contraction *-$90.00* _Business (per seat)_\n• Peakpath Health — Contraction *-$90.00* _Business (per seat)_\n• Echowind Analytics — Churn *-$29.00* _Starter_"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:rotating_light: At risk now*\nPast due: *$1,332* MRR (4) \n   • Cedarbridge Agency $1,125\n   • Cloudloop Finance $99.00\n   • Silverforge Studio $79.20\nScheduled to cancel: *$1,403* MRR (5)\n   • Deltaloop Studio $1,080 on Dec 22\n   • Peakstone Analytics $99.00 on Dec 28\n   • Pixelpath Works $99.00 on Dec 25\nTrials: 5 ($772.29 potential MRR, 1 ending in 7 days)"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Why customers left*\n• Too complex: 2 ($328.00)\n• Quality issues: 1 ($99.00)\n• Failed payment (involuntary): 1 ($29.00)\n• Missing features: 1 ($29.00)"
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:memo: Summary*\n• Biggest growth driver: new customers (+$2,280 from 17 customers).\n• Customer churn 4.3% (5 of 115) — watch it; $479.20 MRR lost.\n• Quick ratio 4.16: efficient growth (4+ is best in class).\n• Top churn reason: Too complex (2 customers, $328.00).\n• $1,332 MRR is past due across 4 customers — recover these payments before Stripe cancels them.\n• $1,403 MRR is scheduled to cancel (5 customers) — reach out while they can still be saved."
+      }
+    }
+  ],
+  "unfurl_links": false
+}

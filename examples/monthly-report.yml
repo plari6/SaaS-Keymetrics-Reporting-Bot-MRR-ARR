@@ -1,0 +1,22 @@
+# Serverless alternative to `serve`: GitHub Actions sends the monthly report (copy to .github/workflows/).
+# Store STRIPE_SECRET_KEY and SLACK_WEBHOOK_URL as repository secrets.
+# Exactly-once is guaranteed by the schedule itself here (no persistent SQLite between runs).
+name: monthly-saas-metrics
+on:
+  schedule:
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --omit=dev
+      - run: node bin/saasmetrics.ts report --period month --send
+        env:
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          REPORT_TZ: UTC
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

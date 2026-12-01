@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Acme",
+    "stripeKey": "env:ACME_STRIPE_KEY",
+    "slackWebhook": ["env:ACME_SLACK_WEBHOOK", "env:ACME_INVESTORS_WEBHOOK"],
+    "currency": "usd",
+    "timezone": "America/New_York",
+    "history": "invoices",
+    "grossMargin": 0.82,
+    "slackTeamIds": ["T0ACME"],
+    "schedules": { "monthly": "0 9 1 * *", "weekly": "0 9 * * 1", "daily": null }
+  },
+  {
+    "name": "Berlin-Analytics",
+    "stripeKey": "env:BERLIN_STRIPE_KEY",
+    "slackWebhook": "env:BERLIN_SLACK_WEBHOOK",
+    "currency": "eur",
+    "timezone": "Europe/Berlin",
+    "fxRates": "USD=0.93,GBP=1.17",
+    "slackChannelIds": ["C0BERLINMETRICS"],
+    "schedules": { "monthly": "0 8 1 * *", "weekly": null, "daily": "0 8 * * 1-5" }
+  }
+]

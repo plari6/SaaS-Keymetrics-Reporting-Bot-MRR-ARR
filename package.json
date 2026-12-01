@@ -1,0 +1,33 @@
+{
+  "name": "saas-metrics-bot",
+  "version": "1.0.0",
+  "description": "SaaS key metrics reporting bot: calculates MRR, ARR, churn rate, ARPU, NRR and MRR movements from Stripe and posts founder reports to Slack.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "saasmetrics": "bin/saasmetrics.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node bin/saasmetrics.ts serve",
+    "dev": "node --watch bin/saasmetrics.ts serve",
+    "demo": "node bin/saasmetrics.ts demo",
+    "cli": "node bin/saasmetrics.ts",
+    "typecheck": "tsc",
+    "test": "tsc && node --test \"test/**/*.test.ts\"",
+    "test:unit": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "croner": "^11.0.1",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
